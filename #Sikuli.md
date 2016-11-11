@@ -1,5 +1,3 @@
-#Sikuli
-
 ## Who developed the tool? 
 Sikuli was an open-source research project at the User Interface Design Group
 Now Sikuli is maintained and further developed by Raimund Hocke (aka RaiMan) together with the open-source community.
